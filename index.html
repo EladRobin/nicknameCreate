@@ -32,9 +32,17 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
 .warn{color:var(--warn);font-size:13px;margin-top:8px;min-height:18px}
 .extra[hidden]{display:none}
 @media(max-width:850px){.layout{grid-template-columns:1fr}.preview{padding:14px}}
+
+/* Singa Toolbox: fixed shortcut back to the central tools page */
+#singa-home-link{position:fixed;z-index:99999;inset-inline-start:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 17px;border:1px solid rgba(255,255,255,.25);border-radius:999px;background:#1d4e89;color:#fff!important;font:600 14px/1.2 Arial, sans-serif;text-decoration:none!important;box-shadow:0 4px 16px rgba(0,0,0,.22);direction:rtl;white-space:nowrap;transition:transform .15s,background .15s}
+#singa-home-link:hover{background:#163c6b;transform:translateY(-2px)}
+#singa-home-link:focus-visible{outline:3px solid #29a9e0;outline-offset:3px}
+@media(max-width:480px){#singa-home-link{inset-inline-start:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px));padding:10px 14px;font-size:13px}}
 </style>
 </head>
 <body>
+<a id="singa-home-link" href="https://singa-toolbox.onrender.com/" aria-label="חזרה לדף הראשי של Singa Toolbox">← חזרה לכל הכלים</a>
+
 <div class="wrap">
   <h1>מחולל חתימות: עד 3 תפקידים</h1>
   <p class="sub">הוסיפו תפקידים וראו איך החתימה נשארת מצומצמת. אפשר לכבות את ההקטנה האוטומטית כדי להשוות.</p>
